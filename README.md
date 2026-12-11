@@ -1,4 +1,4 @@
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -17,6 +17,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources**|Rabea Rogge et.al.|[2612.16809](http://arxiv.org/abs/2612.16809)|null|
+|**2026-12-10**|**Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness**|Feinan Cheng et.al.|[2612.16456](http://arxiv.org/abs/2612.16456)|null|
+|**2026-12-10**|**Transfer Learning of Plasma Dynamics Models across Tokamaks via Explicit-Latent Representations**|Shenxinkai Zheng et.al.|[2612.16452](http://arxiv.org/abs/2612.16452)|null|
+|**2026-12-10**|**Bi-level Trajectory Optimization and Robustness Evaluation**|Ying Zhang et.al.|[2612.16277](http://arxiv.org/abs/2612.16277)|null|
 |**2026-12-09**|**A strong lower bound for the topological complexity of lens spaces**|Yuki Minowa et.al.|[2612.15373](http://arxiv.org/abs/2612.15373)|null|
 |**2026-12-09**|**Soft Aerial Grasping with GP-Corrected Constant-Curvature Whole Body Planning**|Aabhash Bhandari et.al.|[2612.15255](http://arxiv.org/abs/2612.15255)|null|
 |**2026-12-09**|**PRESAGE: Predictive RErouting for Safe Action GEneration**|Gabriel Peixoto de Carvalho et.al.|[2612.14886](http://arxiv.org/abs/2612.14886)|null|
@@ -2382,12 +2386,13 @@
 |**2018-05-28**|**A Data-Driven Approach for Autonomous Motion Planning and Control in Off-Road Driving Scenarios**|Hossein Rastgoftar et.al.|[1805.09951](http://arxiv.org/abs/1805.09951)|null|
 |**2015-04-30**|**Planning for Optimal Feedback Control in the Volume of Free Space**|Dmitry Yershov et.al.|[1504.07940](http://arxiv.org/abs/1504.07940)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## End-to-end Driving
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing**|Zirui Li et.al.|[2612.16385](http://arxiv.org/abs/2612.16385)|null|
 |**2026-12-09**|**GeoAuto: Output-Level Geometry Supervision for Driving VLAs**|Feng Qiao et.al.|[2612.15210](http://arxiv.org/abs/2612.15210)|null|
 |**2026-12-08**|**BATPriors: Learning Behavior-Aware Trajectory Priors for End-to-End Autonomous Driving**|Haojie Gui et.al.|[2612.13257](http://arxiv.org/abs/2612.13257)|null|
 |**2026-12-04**|**NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving**|Jungho Kim et.al.|[2612.07032](http://arxiv.org/abs/2612.07032)|null|
@@ -2684,7 +2689,7 @@
 |**2020-06-08**|**Explaining Autonomous Driving by Learning End-to-End Visual Attention**|Luca Cultrera et.al.|[2006.03347](http://arxiv.org/abs/2006.03347)|null|
 |**2020-10-27**|**Multimodal End-to-End Autonomous Driving**|Yi Xiao et.al.|[1906.03199](http://arxiv.org/abs/1906.03199)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Prediction
 
@@ -3763,12 +3768,23 @@
 |**2021-01-19**|**PiP: Planning-informed Trajectory Prediction for Autonomous Driving**|Haoran Song et.al.|[2003.11476](http://arxiv.org/abs/2003.11476)|null|
 |**2020-11-09**|**DROGON: A Trajectory Prediction Model based on Intention-Conditioned Behavior Reasoning**|Chiho Choi et.al.|[1908.00024](http://arxiv.org/abs/1908.00024)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Autonomous Driving
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**|Junwei He et.al.|[2612.17181](http://arxiv.org/abs/2612.17181)|null|
+|**2026-12-10**|**Boosting Driving World Models with LiDAR Supervision**|Stéphane Eilles-Chan Way et.al.|[2612.17126](http://arxiv.org/abs/2612.17126)|null|
+|**2026-12-10**|**Is it Explanation or Control? An Experimental Study of Counterfactual Explanations and User Control in News Recommender Systems**|Fehmican Aydemir et.al.|[2612.17106](http://arxiv.org/abs/2612.17106)|null|
+|**2026-12-10**|**QuadGlyph-JEPA: Visual Market Encodings, Matched Pretraining Controls, and an Empirical Test of Target Alignment on Listed Equities**|Mohan Reddy et.al.|[2612.16795](http://arxiv.org/abs/2612.16795)|null|
+|**2026-12-10**|**SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving**|Stefan Orf et.al.|[2612.16599](http://arxiv.org/abs/2612.16599)|null|
+|**2026-12-10**|**DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing**|Zirui Li et.al.|[2612.16385](http://arxiv.org/abs/2612.16385)|null|
+|**2026-12-10**|**Enhancing Reinforcement Learning for Autonomous Driving with Outcome-Related Reward Shaping**|Siyuan Chen et.al.|[2612.16215](http://arxiv.org/abs/2612.16215)|null|
+|**2026-12-10**|**SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse**|Rocky Wang et.al.|[2612.16000](http://arxiv.org/abs/2612.16000)|null|
+|**2026-12-10**|**Self-Oscillating Magnetic Bragg Mirror**|Shuai Zhang et.al.|[2612.15983](http://arxiv.org/abs/2612.15983)|null|
+|**2026-12-09**|**Photogalvanic effect in Ising superconductors**|Alex Levchenko et.al.|[2612.15640](http://arxiv.org/abs/2612.15640)|null|
+|**2026-12-09**|**OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering**|Yiran Zhang et.al.|[2612.15629](http://arxiv.org/abs/2612.15629)|null|
 |**2026-12-09**|**An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection**|Alaa Daoud et.al.|[2612.15425](http://arxiv.org/abs/2612.15425)|null|
 |**2026-12-09**|**Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work**|Jiaji Deng et.al.|[2612.15352](http://arxiv.org/abs/2612.15352)|null|
 |**2026-12-09**|**Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts**|Klara Reichard et.al.|[2612.15289](http://arxiv.org/abs/2612.15289)|null|
@@ -7791,18 +7807,20 @@
 |**2019-11-12**|**Multi-Agent Connected Autonomous Driving using Deep Reinforcement Learning**|Praveen Palanisamy et.al.|[1911.04175](http://arxiv.org/abs/1911.04175)|null|
 |**2017-04-11**|**Deep Reinforcement Learning framework for Autonomous Driving**|Ahmad El Sallab et.al.|[1704.02532](http://arxiv.org/abs/1704.02532)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Simulation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation**|Tianyi Yang et.al.|[2612.17071](http://arxiv.org/abs/2612.17071)|null|
+|**2026-12-10**|**An Industry Experience on Exploring Attack Scenario Generation for Automotive Ethernet: Focus on DoIP**|Deborah Amanor et.al.|[2612.16775](http://arxiv.org/abs/2612.16775)|null|
 |**2026-12-09**|**CARLAcoustics: An Open-Source, Modular Approach to Dynamic Acoustic Generation for the CARLA Simulator**|Patrick Rebling et.al.|[2612.14923](http://arxiv.org/abs/2612.14923)|null|
 |**2026-12-08**|**WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation**|Soheil Gholami Shahrouz et.al.|[2612.14096](http://arxiv.org/abs/2612.14096)|null|
 |**2026-12-08**|**A Fair Dynamic Distribution Grid Tariff**|Alice Foster et.al.|[2612.13944](http://arxiv.org/abs/2612.13944)|null|
 |**2026-12-08**|**Scalable Rollout Generation for Generative Driving Simulators**|Shashanka Venkataramanan et.al.|[2612.13933](http://arxiv.org/abs/2612.13933)|null|
 |**2026-12-08**|**Agentic AI Red Teaming Framework in the Military Domain**|Clara Maathuis et.al.|[2612.13035](http://arxiv.org/abs/2612.13035)|null|
-|**2026-12-07**|**FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments**|Shengding Liu et.al.|[2612.12106](http://arxiv.org/abs/2612.12106)|null|
+|**2026-12-09**|**FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments**|Shengding Liu et.al.|[2612.12106](http://arxiv.org/abs/2612.12106)|null|
 |**2026-12-07**|**Online Learning of Driver-Preferred Lateral References for Personalized Automated Driving**|Jaeyoon Kim et.al.|[2612.11451](http://arxiv.org/abs/2612.11451)|null|
 |**2026-12-05**|**High-Gain Observer-Based Output-Feedback Control for Trajectory Tracking: Application to Civil Aircraft Landing**|Nabarun Ghosh et.al.|[2612.08783](http://arxiv.org/abs/2612.08783)|null|
 |**2026-12-05**|**Physics-Inspired Proactive Channel Sampling for Data Down Scaling in Wireless AI Model Training**|Ridong Li et.al.|[2612.08665](http://arxiv.org/abs/2612.08665)|null|
@@ -8565,12 +8583,13 @@
 |**2021-11-16**|**Towards Optimal Strategies for Training Self-Driving Perception Models in Simulation**|David Acuna et.al.|[2111.07971](http://arxiv.org/abs/2111.07971)|null|
 |**2020-07-08**|**Imitation Learning Approach for AI Driving Olympics Trained on Real-world and Simulation Data Simultaneously**|Mikita Sazanovich et.al.|[2007.03514](http://arxiv.org/abs/2007.03514)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Perception
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**PaDO: Bridging Sparse Detection and Dense Occupancy for 3D Panoptic Driving Scene Understanding**|Hanyoung An et.al.|[2612.16394](http://arxiv.org/abs/2612.16394)|null|
 |**2026-12-09**|**Adaptive Spatial Reasoning with Evolving Visual Expert Selection**|Yu Cheng et.al.|[2612.15172](http://arxiv.org/abs/2612.15172)|null|
 |**2026-12-08**|**Ultralytics Tracker: Online Multi-Object Tracking with Detector-Native Appearance and Motion Uncertainty**|Glenn Jocher et.al.|[2612.14102](http://arxiv.org/abs/2612.14102)|null|
 |**2026-12-08**|**WildTrack3D: Metric 3D Tracking in the Wild**|Weikai Huang et.al.|[2612.12963](http://arxiv.org/abs/2612.12963)|null|
@@ -9215,7 +9234,7 @@
 |**2021-08-11**|**Joint Multi-Object Detection and Tracking with Camera-LiDAR Fusion for Autonomous Driving**|Kemiao Huang et.al.|[2108.04602](http://arxiv.org/abs/2108.04602)|null|
 |**2021-07-13**|**CFTrack: Center-based Radar and Camera Fusion for 3D Multi-Object Tracking**|Ramin Nabati et.al.|[2107.05150](http://arxiv.org/abs/2107.05150)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Blake-Jiang/ad-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Blake-Jiang/ad-arxiv-daily/graphs/contributors
