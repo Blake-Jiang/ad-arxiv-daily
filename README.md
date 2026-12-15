@@ -2700,6 +2700,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-13**|**BioScout: Agentic Evidence Navigation for Biomedical Knowledge Graph Link Prediction**|Pengcheng Wu et.al.|[2612.20542](http://arxiv.org/abs/2612.20542)|null|
+|**2026-12-12**|**Deterring Machines: A Preregistered Experiment on Sanction Threats and the Generality of Rule-Breaking in 44 AI Models**|Murat Ozer et.al.|[2612.20037](http://arxiv.org/abs/2612.20037)|null|
+|**2026-12-11**|**Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription**|Alex Zongo et.al.|[2612.19422](http://arxiv.org/abs/2612.19422)|null|
 |**2026-12-11**|**Phase-Quadrant Tracking: Transmission- and Storage-Efficient Acoustic Sensing over Coherent Optical Transceivers**|Max Brenner et.al.|[2612.18480](http://arxiv.org/abs/2612.18480)|null|
 |**2026-12-08**|**Robust, Then Precise: Making Video Models Great Point Trackers**|Kolja Bauer et.al.|[2612.13468](http://arxiv.org/abs/2612.13468)|null|
 |**2026-12-08**|**Resolvent-memory learning for neural operators**|Zhizhong Zhang et.al.|[2612.12568](http://arxiv.org/abs/2612.12568)|null|
@@ -7830,9 +7833,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**Agentic Controller Design from Quantitative and Natural-Language Feedback**|Davide Risi et.al.|[2612.22550](http://arxiv.org/abs/2612.22550)|null|
+|**2026-12-13**|**Intelligent Driver Monitoring During Automation Supervision: Driver-Specific Gaze Modeling and Probabilistic Deviation Detection**|Jaeyoon Kim et.al.|[2612.20986](http://arxiv.org/abs/2612.20986)|null|
+|**2026-12-13**|**Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding**|Artem Pshenitsyn et.al.|[2612.20811](http://arxiv.org/abs/2612.20811)|null|
+|**2026-12-12**|**Validation-Selected Post-Hoc Calibration of Joint Crash Risk in Multi-Asset Scenario Generators**|Yanhui Ren et.al.|[2612.19719](http://arxiv.org/abs/2612.19719)|null|
+|**2026-12-11**|**Evaluating the Realism, Utility, Diversity and Coherence of Synthetic Inertial Driving Data from CARLA and SUMO**|Renan Florencio et.al.|[2612.19481](http://arxiv.org/abs/2612.19481)|null|
+|**2026-12-11**|**Taming Uncertainty in Critical Scenario Generation for Testing Automated Driving Systems**|Selma Grosse et.al.|[2612.19361](http://arxiv.org/abs/2612.19361)|null|
 |**2026-12-11**|**AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport**|Yinghao Li et.al.|[2612.18458](http://arxiv.org/abs/2612.18458)|null|
 |**2026-12-11**|**RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation**|Tung Phan-Minh et.al.|[2612.17894](http://arxiv.org/abs/2612.17894)|null|
-|**2026-12-10**|**DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation**|Tianyi Yang et.al.|[2612.17071](http://arxiv.org/abs/2612.17071)|null|
+|**2026-12-13**|**DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation**|Tianyi Yang et.al.|[2612.17071](http://arxiv.org/abs/2612.17071)|null|
 |**2026-12-10**|**An Industry Experience on Exploring Attack Scenario Generation for Automotive Ethernet: Focus on DoIP**|Deborah Amanor et.al.|[2612.16775](http://arxiv.org/abs/2612.16775)|null|
 |**2026-12-09**|**CARLAcoustics: An Open-Source, Modular Approach to Dynamic Acoustic Generation for the CARLA Simulator**|Patrick Rebling et.al.|[2612.14923](http://arxiv.org/abs/2612.14923)|null|
 |**2026-12-08**|**WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation**|Soheil Gholami Shahrouz et.al.|[2612.14096](http://arxiv.org/abs/2612.14096)|null|
